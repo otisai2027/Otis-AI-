@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Otis AI</title>
+    <style>
+        body {
+            background: #f5f6f7;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .sidebar {
+            width: 220px;
+            background: #1a1a1a;
+            height: 100vh;
+            position: fixed;
+            padding-top: 20px;
+        }
+        .sidebar h2 {
+            color: #4ade80;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .sidebar a {
+            display: block;
+            color: #ffffff;
+            padding: 14px 25px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .sidebar a:hover {
+            background: #2d2d2d;
+            color: #4ade80;
+        }
+        .main {
+            margin-left: 240px;
+            padding: 40px;
+        }
+        .status {
+            text-align: right;
+            color: #22c55e;
+            font-weight: bold;
+        }
+        .dot {
+            height: 10px;
+            width: 10px;
+            background-color: #22c55e;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+        }
+        .welcome {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            margin-bottom: 25px;
+        }
+        .boxes {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        h1 { color: #1a1a1a; margin-top: 0; }
+        h3 { color: #4ade80; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>OTIS AI</h2>
+        <a href="#">🏠 Home</a>
+        <a href="#">📁 Profile</a>
+        <a href="#">✍️ CV</a>
+        <a href="#">💼 Jobs</a>
+        <a href="#">📄 UC Record</a>
+        <a href="#">⚙️ Settings</a>
+    </div>
+
+    <div class="main">
+        <div class="status"><span class="dot"></span>Available</div>
+
+        <div class="welcome">
+            <h1>Good morning — welcome back</h1>
+            <p style="font-size: 18px; color: #555;">Small steps. Real possibilities.</p>
+            <h3>Your career, moving forward.</h3>
+        </div>
+
+        <div class="boxes">
+            <div class="box">
+                <h2>12</h2>
+                <p>Jobs for you</p>
+            </div>
+            <div class="box">
+                <h2>3</h2>
+                <p>Applications in progress</p>
+            </div>
+            <div class="box">
+                <h2>4</h2>
+                <p>Saved roles</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
